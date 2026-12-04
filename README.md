@@ -100,6 +100,29 @@ The initial tests did not indicate an obvious basic IP configuration, gateway, D
 
 Further investigation would be necessary to identify browser-specific, proxy, VPN, firewall or application-related issues.
 
+
+## Troubleshooting Evidence (Screenshots)
+
+The following screenshots show the results of the network troubleshooting tests performed during this practice.
+
+### 1. IP Configuration
+![IP Configuration](Ticket-1001/IP%20configuration%20-%20ipconfig%20all.png)
+
+### 2. Loopback Connectivity Test
+![Loopback Test](Ticket-1001/Loopback%20connectivity%20test.png)
+
+### 3. Default Gateway Ping Test
+![Gateway Ping](Ticket-1001/Default%20gateway%20ping%20test.png)
+
+### 4. External IP Connectivity Test
+![External IP Test](Ticket-1001/External%20IP%20connectivity%20test.png)
+
+### 5. DNS Resolution Test
+![DNS Resolution](Ticket-1001/DNS%20resolution%20test%20(%60nslookup%60).png)
+
+### 6. TCP Port 443 Connectivity Test
+![TCP Port 443 Test](Ticket-1001/TCP%20port%20443%20connectivity%20test.png)
+
 ## Learning Outcomes
 
 Through this practical exercise, I learned how to:
