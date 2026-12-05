@@ -20,7 +20,7 @@ This project demonstrates practical Windows networking and IT Support troublesho
 | Ticket ID | Problem | Documentation |
 |---|---|---|
 | #1001 | Wi-Fi Connected but No Internet | [View Ticket](Ticket-1001/README.md) |
-| #1002 | PC Not Receiving IP Address | [View Ticket](Ticket-1002/README.md) |
+
 
 ## Project Type
 
