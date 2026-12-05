@@ -94,6 +94,20 @@ TcpTestSucceeded : True
 - DNS resolution was successful.
 - TCP connectivity to port 443 was successful.
 
+  
+## Root Cause Analysis
+
+**Root Cause Status:** Not Identified.
+
+The reported issue could not be reproduced on the tested Windows computer.
+
+The initial tests showed successful connectivity to the default gateway, external IP address, DNS server and TCP port 443.
+
+Further investigation on the affected user's device is required to identify the actual root cause.
+
+**Ticket Status:** Pending Further Investigation.
+
+
 ## Conclusion
 
 The initial tests did not indicate an obvious basic IP configuration, gateway, DNS or TCP port 443 connectivity failure on the tested Windows computer.
